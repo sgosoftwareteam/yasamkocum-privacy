@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaşam Koçum - Gizlilik Politikası</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f8f7ff;
+            color: #2d2d2d;
+            line-height: 1.7;
+        }
+        .header {
+            background: linear-gradient(135deg, #6C63FF, #9C8FFF);
+            color: white;
+            padding: 60px 20px 40px;
+            text-align: center;
+        }
+        .header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 8px; }
+        .header p { opacity: 0.85; font-size: 0.95rem; }
+        .container { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+        .section { background: white; border-radius: 16px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(108,99,255,0.07); }
+        .section h2 { color: #6C63FF; font-size: 1.1rem; font-weight: 600; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; }
+        .section p, .section li { font-size: 0.93rem; color: #444; margin-bottom: 8px; }
+        .section ul { padding-left: 20px; }
+        .section li { margin-bottom: 6px; }
+        .badge { background: #f0eeff; color: #6C63FF; padding: 2px 10px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; }
+        .contact { background: linear-gradient(135deg, #6C63FF, #9C8FFF); color: white; border-radius: 16px; padding: 28px; text-align: center; }
+        .contact h2 { color: white; margin-bottom: 10px; }
+        .contact a { color: white; font-weight: 600; }
+        .updated { text-align: center; color: #999; font-size: 0.82rem; margin-top: 30px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>✨ Yaşam Koçum</h1>
+        <p>Gizlilik Politikası</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>📋 Genel Bakış</h2>
+            <p>Yaşam Koçum uygulaması, kullanıcılarına kişiselleştirilmiş AI destekli koçluk hizmetleri sunmaktadır. Bu gizlilik politikası, hangi verileri topladığımızı, nasıl kullandığımızı ve koruduğumuzu açıklamaktadır.</p>
+        </div>
+
+        <div class="section">
+            <h2>📦 Topladığımız Veriler</h2>
+            <ul>
+                <li><strong>Hesap bilgileri:</strong> E-posta adresi, kullanıcı adı</li>
+                <li><strong>Profil bilgileri:</strong> İsim, burç, ana hedef, koç tonu tercihi</li>
+                <li><strong>Koçluk seansları:</strong> Seans içerikleri, ruh hali bilgileri</li>
+                <li><strong>Hedefler:</strong> Oluşturulan hedefler ve ilerleme bilgileri</li>
+                <li><strong>Kullanım verileri:</strong> Uygulama kullanım istatistikleri</li>
+                <li><strong>Cihaz bilgileri:</strong> FCM token (bildirimler için)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🎯 Verilerin Kullanım Amacı</h2>
+            <ul>
+                <li>Kişiselleştirilmiş AI koçluk deneyimi sunmak</li>
+                <li>Haftalık seans raporları oluşturmak</li>
+                <li>Günlük hatırlatıcı bildirimleri göndermek</li>
+                <li>Uygulama performansını iyileştirmek</li>
+                <li>Premium üyelik yönetimi</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🔒 Veri Güvenliği</h2>
+            <p>Verileriniz Google Firebase altyapısında güvenli şekilde saklanmaktadır. Aşağıdaki güvenlik önlemlerini alıyoruz:</p>
+            <ul>
+                <li>Firebase Authentication ile kimlik doğrulama</li>
+                <li>Firestore güvenlik kuralları ile veri erişim kontrolü</li>
+                <li>Firebase App Check ile yetkisiz erişim engelleme</li>
+                <li>HTTPS şifrelemesi ile veri iletimi</li>
+                <li>Claude API entegrasyonu Cloud Functions proxy üzerinden</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🤖 Yapay Zeka Kullanımı</h2>
+            <p>Uygulamamız, koçluk seansları için Anthropic'in Claude AI modelini kullanmaktadır. Seans içerikleri AI yanıtları oluşturmak amacıyla işlenmektedir. Verileriniz üçüncü taraf AI eğitimi için kullanılmamaktadır.</p>
+        </div>
+
+        <div class="section">
+            <h2>📤 Veri Paylaşımı</h2>
+            <p>Verileriniz üçüncü taraflarla satılmamakta veya kiralanmamaktadır. Yalnızca şu hizmet sağlayıcılarla paylaşılmaktadır:</p>
+            <ul>
+                <li><strong>Google Firebase:</strong> Veri depolama ve kimlik doğrulama</li>
+                <li><strong>Anthropic (Claude API):</strong> AI koçluk yanıtları</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>🗑️ Veri Silme</h2>
+            <p>Hesabınızı ve tüm verilerinizi silebilirsiniz. Bunun için:</p>
+            <ul>
+                <li>Uygulama içi: Profil → Hesabı Sil seçeneğini kullanın</li>
+                <li>E-posta ile: Aşağıdaki iletişim adresimize yazın</li>
+            </ul>
+            <p>Silme talebiniz 30 gün içinde işleme alınır.</p>
+        </div>
+
+        <div class="section">
+            <h2>🔔 Bildirimler</h2>
+            <p>Uygulamamız iki tür bildirim göndermektedir:</p>
+            <ul>
+                <li><strong>Günlük hatırlatıcı:</strong> O gün seans yapılmadıysa akşam 21:00'da</li>
+                <li><strong>Haftalık rapor:</strong> Her Pazartesi akşamı rapor hazır olduğunda</li>
+            </ul>
+            <p>Bildirimleri cihazınızın ayarlarından istediğiniz zaman kapatabilirsiniz.</p>
+        </div>
+
+        <div class="section">
+            <h2>👶 Çocukların Gizliliği</h2>
+            <p>Uygulamamız 13 yaş altı çocuklara yönelik değildir. 13 yaş altı kullanıcılardan bilerek veri toplamıyoruz.</p>
+        </div>
+
+        <div class="section">
+            <h2>🔄 Politika Güncellemeleri</h2>
+            <p>Bu gizlilik politikası zaman zaman güncellenebilir. Önemli değişiklikler uygulama içi bildirimle duyurulacaktır. Güncel politikaya her zaman bu sayfadan ulaşabilirsiniz.</p>
+        </div>
+
+        <div class="contact">
+            <h2>📬 İletişim</h2>
+            <p>Gizlilik ile ilgili sorularınız için:</p>
+            <br>
+            <a href="mailto:destek@yasamkocum.app">destek@yasamkocum.app</a>
+        </div>
+
+        <p class="updated">Son güncelleme: Mart 2026</p>
+    </div>
+</body>
+</html>
